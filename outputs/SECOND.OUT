@@ -1,0 +1,52 @@
+*******02-JUL-2024***************TopSpice 10.25b DEMO    *******11:24:52********
+ INPUT FILE: D:\UNI\ELECTRICAL&ELECTRONIC CIRCUITS\SECOND.CIR
+ Vin 3 0 5                                                                                                                       
+                                                                                                                                                      	
+ ****     INPUT LISTING                    TEMPERATURE =   27.000 DEG C
+
+ ********************************************************DEMO********************
+
+          
+ R2 3 2 1000
+ R1 1 0 1000
+ C1 1 0 1E-6
+ C2 2 1 10E-6
+ .END
+
+
+*******02-JUL-2024***************TopSpice 10.25b DEMO    *******11:24:52********
+ Vin 3 0 5                                                                                                                       
+  
+ ****     CIRCUIT AND SIMULATION CHECK     TEMPERATURE =   27.000 DEG C
+
+ ********************************************************DEMO********************
+
+*ERROR*:  LESS THAN 2 CONNECTIONS AT NODE 3
+
+*ERROR*:  NO DC PATH TO GROUND FROM NODE 2
+
+
+
+  ** CIRCUIT CHECKING AND MODELS PROCESSING COMPLETED
+
+          ***** ERROR: JOB STOPPED
+
+
+ *******************************************
+
+ Thank you for trying TopSpice 10 DEMO.
+
+ To order the full product version, contact:
+
+     Penzar Development
+     PO Box 902791
+     Palmdale, CA 93590
+     U.S.A.
+
+     Tel: 818-884-2246
+     Email: sales.info@penzar.com
+     Website: penzar.com
+
+ *******************************************
+
+

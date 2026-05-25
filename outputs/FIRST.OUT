@@ -1,0 +1,88 @@
+*******02-JUL-2024*****TopSpice  8.46    DEMO  *******11:09:27********
+
+ Vs 3 0 5                                                                        
+                                                                                                                                                      	
+ ****     INPUT LISTING                    TEMPERATURE =   27.000 DEG C
+
+ **********************************************DEM*********************
+
+
+ C1 1 2 1e-6     
+ L1 0 1 1e-6     
+ C2 3 1 1e-6     
+ R1 0 2 100      
+ R2 3 2 100      
+ .END    
+
+
+*******02-JUL-2024*****TopSpice  8.46    DEMO  *******11:09:27********
+
+ Vs 3 0 5                                                                        
+ 
+ ****     CIRCUIT AND SIMULATION CHECK     TEMPERATURE =   27.000 DEG C
+
+ **********************************************DEM*********************
+
+
+
+ ** CIRCUIT CHECKING AND MODELS PROCESSING COMPLETED
+ ** CIRCUIT MATRIX SETUP COMPLETED
+
+
+*******02-JUL-2024*****TopSpice  8.46    DEMO  *******11:09:27********
+
+ Vs 3 0 5                                                                        
+ 
+ ****     ANALYSIS                         TEMPERATURE =   27.000 DEG C
+
+ **********************************************DEM*********************
+
+
+
+*******02-JUL-2024*****TopSpice  8.46    DEMO  *******11:09:27********
+
+ Vs 3 0 5                                                                        
+ 
+ ****     SMALL SIGNAL BIAS SOLUTION       TEMPERATURE =   27.000 DEG C
+
+ **********************************************DEM*********************
+
+                 NODE       VOLTAGE
+
++                V(1)       0.00000000E+00
++                V(2)       0.00000000E+00
++                V(3)       0.00000000E+00
+
+
+               RESISTOR       CURRENT
+
++               I(R1)       0.00000000E+00
++               I(R2)       0.00000000E+00
+
+         JOB CONCLUDED
+
+         Simulation Time          0.03 secs
+
+         TOTAL JOB TIME           0.05 secs
+
+
+
+
+ *******************************************
+
+ Thank you for trying TopSpice 8 DEMO.
+
+ To order the full product version, contact:
+
+     Penzar Development
+     PO Box 900847
+     Palmdale, CA 93590
+     U.S.A.
+
+     Tel: 818-884-2246  Fax: 818-579-9370
+     E-mail: sales.info@penzar.com
+     http://www.penzar.com
+
+ *******************************************
+
+
